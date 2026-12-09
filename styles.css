@@ -838,6 +838,33 @@ body.theme-dark .accent-card {
   background: var(--bg);
 }
 
+.template-bot-strip {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr auto;
+  align-items: center;
+  gap: 18px;
+  margin: 0 0 20px;
+  padding: 18px 20px;
+  border: 1px solid rgba(167, 139, 250, 0.24);
+  border-radius: 18px;
+  background: linear-gradient(135deg, rgba(167, 139, 250, 0.11), rgba(118, 81, 187, 0.04));
+}
+
+.template-bot-strip strong {
+  font-family: "Space Grotesk", "Manrope", sans-serif;
+}
+
+.template-bot-strip span {
+  color: var(--muted);
+  font-size: 0.86rem;
+}
+
+.template-bot-strip a {
+  font-size: 0.82rem;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
 .template-grid {
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
@@ -1357,6 +1384,9 @@ body.page-ready .intro-screen {
 }
 
 @media (max-width: 920px) {
+  .template-bot-strip {
+    grid-template-columns: 1fr;
+  }
   .hero-grid,
   .about-grid,
   .certificate-grid,

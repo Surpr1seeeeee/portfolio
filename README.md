@@ -1,5 +1,20 @@
 # Portfolio — Surpr1se
 
+## Market shortlist
+
+The strongest template niches for local lead generation are scored for repeat demand, need for trust, ease of lead capture and price flexibility:
+
+1. **Cleaning** — recurring demand, strong photo-led trust, quote and scheduling forms.
+2. **Electrician / local trades** — urgent and planned jobs, high callout value, easy phone and quote conversion.
+3. **Barber / beauty booking** — repeated appointments, strong visual branding and simple calendar conversion.
+4. **Automotive repair** — diagnostics and recurring maintenance, clear estimate-first workflow.
+5. **Dental / healthcare** — high-intent enquiries and online booking, with stricter accuracy and compliance needs.
+6. **Real estate** — valuable leads and strong listing presentation, but more data maintenance and integration complexity.
+7. **Event venues** — premium projects and long enquiry cycles, visually impressive but geographically dependent.
+8. **Apartments / short stays** — good booking value and strong imagery, but needs accurate availability and payment policy.
+
+All portfolio projects are clearly marked as fictional concepts. Replace names, addresses, prices, testimonials, images and credentials before publication or resale.
+
 Персональное портфолио веб-разработки: сайты для малого бизнеса, Telegram- и Discord-боты, примеры работ и ориентировочные цены.
 
 ## Запуск сайта локально на Mac

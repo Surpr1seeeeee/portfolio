@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>North &amp; Blade — Modern barbershop</title>
+  <meta name="description" content="Premium barbershop website template with cuts, grooming, bookings and local brand presentation.">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../template-base.css">
+  <style>
+    :root { --ink:#ebe7dc; --paper:#171411; --violet:#cdbb91; --violet-dark:#2a2520; --line:rgba(255,255,255,.12); --shadow:0 24px 70px rgba(0,0,0,.32); }
+    body { background:var(--paper);color:var(--ink) }
+    h1,h2,h3,.brand { font-family:Oswald,sans-serif;text-transform:uppercase }
+    .topbar { border-color:var(--line) }.nav a { color:var(--ink) }.nav .cta,.button { background:var(--violet);color:#171411 }
+    .hero-copy > p:not(.eyebrow),.section-heading > p,.card p { color:#aaa193 }.hero-media::after { background:linear-gradient(90deg,var(--paper),transparent 22%) }
+    .card,.proof { background:#211d18;border-color:var(--line) }.proof { border-top-color:var(--violet) }.cta-band { background:linear-gradient(135deg,#2a2520,#706548) }
+  </style>
+  <script src="../template-base.js" defer></script>
+</head>
+<body>
+  <header class="shell topbar"><a class="brand" href="#"><span class="brand-mark">N</span><span>NORTH &amp; BLADE</span></a><nav class="nav" aria-label="Main navigation"><a href="#services">Services</a><a href="#team">The team</a><a class="cta" href="#booking">Book a chair</a></nav><button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">Menu</button></header>
+  <main>
+    <section class="hero">
+      <div class="hero-copy"><p class="eyebrow">Cuts · Shaves · Grooming</p><h1>Sharp work. No fuss.</h1><p>A modern neighborhood barbershop for considered cuts, clean fades and an unhurried chair experience.</p><div class="hero-actions"><a class="button" href="#booking">Book an appointment</a><a href="#services">View services</a></div></div>
+      <div class="hero-media"><img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&amp;fit=crop&amp;w=1400&amp;q=85" alt="Modern barbershop interior and barber chair"></div>
+    </section>
+    <section class="section" id="services"><div class="shell"><div class="section-heading"><div><p class="eyebrow">The menu</p><h2>Well cut. Properly finished.</h2></div><p>Walk in or book ahead. Each service begins with a proper consultation.</p></div><div class="grid">
+      <article class="card"><h3>Signature cut</h3><p>Consultation, wash, cut and finish. Built around your hair and the way you wear it.</p></article>
+      <article class="card"><h3>Cut &amp; beard</h3><p>A complete reset with a considered haircut and precise beard shape and detail.</p></article>
+      <article class="card"><h3>Hot towel shave</h3><p>Traditional preparation, a close shave and post-shave care for a clean finish.</p></article>
+    </div></div></section>
+    <section class="section" id="team"><div class="shell"><div class="proof-grid"><div class="proof"><strong>Tue—Fri</strong><span>Late appointments</span></div><div class="proof"><strong>4 chairs</strong><span>Walk-ins welcome</span></div><div class="proof"><strong>Clean</strong><span>Tools &amp; station care</span></div><div class="proof"><strong>Local</strong><span>Independent barbershop</span></div></div></div></section>
+    <section class="section"><div class="shell"><div class="section-heading"><div><p class="eyebrow">The chair experience</p><h2>From consultation to final detail.</h2></div><p>Good grooming should feel considered, relaxed and easy to repeat.</p></div><div class="process-grid">
+      <article class="process-step"><span>01 / TALK</span><h3>Define the result</h3><p>We discuss routine, hair texture and the look you want.</p></article>
+      <article class="process-step"><span>02 / CUT</span><h3>Shape it cleanly</h3><p>Careful work, clear lines and regular check-ins.</p></article>
+      <article class="process-step"><span>03 / DETAIL</span><h3>Finish properly</h3><p>Beard, neckline and styling adjusted to the final cut.</p></article>
+      <article class="process-step"><span>04 / MAINTAIN</span><h3>Know the upkeep</h3><p>Leave with simple product and return-time advice.</p></article>
+    </div></div></section>
+    <section class="section"><div class="shell"><div class="section-heading"><div><p class="eyebrow">Before your visit</p><h2>Quick answers.</h2></div></div><div class="faq-grid">
+      <details open><summary>Can I book a specific barber?</summary><p>Yes. The final template can show service providers and live available times.</p></details>
+      <details><summary>Do you accept walk-ins?</summary><p>Walk-ins are welcome when a chair is free. Booking is best for specific times.</p></details>
+      <details><summary>What if I am unsure about a style?</summary><p>The consultation is designed to explain options before the cut begins.</p></details>
+      <details><summary>Can I add beard or grooming work?</summary><p>Yes. Add-ons can be selected during the real booking flow.</p></details>
+    </div></div></section>
+    <section class="section" id="booking"><div class="shell lead-panel"><div><p class="eyebrow">Your chair is ready</p><h2>Choose your cut. Pick your time.</h2><p>Fictional barbershop concept. Replace booking details before publishing.</p><div class="bot-addon"><div><strong>Telegram bot available</strong><span>Appointments, reminders and waitlist updates.</span></div><span>OPTIONAL</span></div></div>
+      <form class="form" data-lead-form><label>Name<input name="name" required></label><label>Phone or Telegram<input name="contact" required></label><label>Service<select><option>Signature cut</option><option>Cut &amp; beard</option><option>Hot towel shave</option></select></label><label>Preferred time<input name="time" type="datetime-local"></label><label class="wide">Anything for the barber?<textarea name="message" rows="4"></textarea></label><button class="button wide" type="submit">Prepare my booking</button><p class="form-status wide" data-form-status role="status"></p></form>
+    </div></section>
+  </main>
+  <footer><div class="shell">© <span data-year></span> North &amp; Blade · Fictional concept</div></footer>
+</body>
+</html>

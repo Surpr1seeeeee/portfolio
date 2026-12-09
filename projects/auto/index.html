@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Apex Garage — Independent auto repair</title>
+  <meta name="description" content="Independent garage template for diagnostics, maintenance and transparent vehicle repairs.">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../template-base.css">
+  <style>
+    :root { --ink:#ede9e2; --paper:#111214; --violet:#f05a3c; --violet-dark:#282726; --line:rgba(255,255,255,.12); --shadow:0 24px 70px rgba(0,0,0,.35); }
+    body{background:var(--paper);color:var(--ink)}h1,h2,h3,.brand{font-family:"Space Grotesk",sans-serif}.topbar{border-color:var(--line)}.nav a{color:var(--ink)}.nav .cta,.button{background:var(--violet);color:#fff}
+    .hero-copy>p:not(.eyebrow),.section-heading>p,.card p{color:#aaa49c}.hero-media::after{background:linear-gradient(90deg,var(--paper),transparent 22%)}.card,.proof{background:#1b1c1e;border-color:var(--line)}.proof{border-top-color:var(--violet)}.cta-band{background:linear-gradient(135deg,#262729,#7b2f22)}
+  </style>
+  <script src="../template-base.js" defer></script>
+</head>
+<body>
+  <header class="shell topbar"><a class="brand" href="#"><span class="brand-mark">A</span><span>APEX GARAGE</span></a><nav class="nav" aria-label="Main navigation"><a href="#services">Services</a><a href="#process">Process</a><a class="cta" href="#booking">Book a diagnosis</a></nav><button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">Menu</button></header>
+  <main>
+    <section class="hero">
+      <div class="hero-copy"><p class="eyebrow">Independent diagnostics &amp; repair</p><h1>Fix it properly. Explain it clearly.</h1><p>Practical vehicle care without vague estimates or surprise approvals. Diagnostics, maintenance and repairs by an independent local team.</p><div class="hero-actions"><a class="button" href="#booking">Book diagnostics</a><a href="tel:+10000000000">Call (000) 000-0000</a></div></div>
+      <div class="hero-media"><img src="https://images.unsplash.com/photo-1486006920555-c77dcf18193c?auto=format&amp;fit=crop&amp;w=1400&amp;q=85" alt="Independent mechanic inspecting a vehicle in a workshop"></div>
+    </section>
+    <section class="section" id="services"><div class="shell"><div class="section-heading"><div><p class="eyebrow">Workshop services</p><h2>Know what your car needs.</h2></div><p>We identify the issue, explain the options and agree the next step before repair work starts.</p></div><div class="grid">
+      <article class="card"><h3>Diagnostics</h3><p>Warning lights, unusual sounds and performance changes checked with a clear written report.</p></article>
+      <article class="card"><h3>Servicing &amp; maintenance</h3><p>Scheduled care, inspections, fluids, filters, brakes and everyday wear items.</p></article>
+      <article class="card"><h3>Repairs</h3><p>Mechanical and electrical repairs with documented parts and approval before extra work.</p></article>
+    </div></div></section>
+    <section class="section" id="process"><div class="shell"><div class="proof-grid"><div class="proof"><strong>Check</strong><span>Diagnose the issue</span></div><div class="proof"><strong>Explain</strong><span>Show the real options</span></div><div class="proof"><strong>Approve</strong><span>No surprise work</span></div><div class="proof"><strong>Return</strong><span>Ready for the road</span></div></div></div></section>
+    <section class="section"><div class="shell"><div class="section-heading"><div><p class="eyebrow">Repair process</p><h2>Clear before the tools come out.</h2></div><p>A customer-facing flow that shows care, control and no vague “we’ll see”.</p></div><div class="process-grid">
+      <article class="process-step"><span>01 / CHECK IN</span><h3>Describe the issue</h3><p>Symptoms, warning lights and recent changes.</p></article>
+      <article class="process-step"><span>02 / INSPECT</span><h3>Diagnose the vehicle</h3><p>Relevant checks and a written finding.</p></article>
+      <article class="process-step"><span>03 / APPROVE</span><h3>Agree the repair</h3><p>Price and scope explained before work proceeds.</p></article>
+      <article class="process-step"><span>04 / HAND BACK</span><h3>Explain the result</h3><p>Completed work and useful next-maintenance advice.</p></article>
+    </div></div></section>
+    <section class="section"><div class="shell"><div class="section-heading"><div><p class="eyebrow">Questions</p><h2>Less uncertainty at the counter.</h2></div></div><div class="faq-grid">
+      <details open><summary>Do I need an estimate first?</summary><p>Yes. The diagnostic scope and likely cost should be confirmed before any deeper repair.</p></details>
+      <details><summary>Can I approve work separately?</summary><p>Optional extra repairs can be held for a separate approval instead of added automatically.</p></details>
+      <details><summary>Can you inspect a used car?</summary><p>The template can include pre-purchase inspections and a structured condition summary.</p></details>
+      <details><summary>How is vehicle status shared?</summary><p>It can be shared by phone, email or Telegram with approved updates.</p></details>
+    </div></div></section>
+    <section class="section" id="booking"><div class="shell lead-panel"><div><p class="eyebrow">Tell us what is happening</p><h2>We will put the right check first.</h2><p>Fictional garage concept. Replace all business details and credentials before publishing.</p><div class="bot-addon"><div><strong>Telegram bot available</strong><span>Diagnosis requests, owner alerts and repair updates.</span></div><span>OPTIONAL</span></div></div>
+      <form class="form" data-lead-form><label>Name<input name="name" required></label><label>Phone or Telegram<input name="contact" required></label><label>Vehicle<input name="vehicle" placeholder="Make, model, year"></label><label>Service<select><option>Diagnostics</option><option>Scheduled service</option><option>Brake repair</option><option>Electrical fault</option></select></label><label class="wide">What is happening?<textarea name="message" rows="4"></textarea></label><button class="button wide" type="submit">Prepare my appointment</button><p class="form-status wide" data-form-status role="status"></p></form>
+    </div></section>
+  </main>
+  <footer><div class="shell">© <span data-year></span> Apex Garage · Fictional concept</div></footer>
+</body>
+</html>
