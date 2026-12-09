@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Dmitry — frontend developer and web designer portfolio. Projects, skills, and contact information."
+      content="Dmitry builds responsive websites and practical Telegram and Discord bots for small businesses."
     />
     <title>Dmitry | Portfolio</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -31,8 +31,9 @@
  
           <div class="header-actions">
             <div class="lang-switch" aria-label="Language switcher">
-              <button class="lang-btn active" type="button" data-lang="ru">RU</button>
-              <button class="lang-btn" type="button" data-lang="en">EN</button>
+              <button class="lang-btn active" type="button" data-lang="en">EN</button>
+              <button class="lang-btn" type="button" data-lang="uk">UK</button>
+              <button class="lang-btn" type="button" data-lang="ru">RU</button>
             </div>
  
             <button class="theme-toggle" type="button" aria-label="Toggle day and night mode" aria-pressed="false">
@@ -51,9 +52,10 @@
  
           <nav class="main-nav" aria-label="Main navigation">
             <a href="#about" data-i18n="nav-about">About</a>
-            <a href="#education" data-i18n="nav-education">Education</a>
-            <a href="#projects" data-i18n="nav-projects">Projects</a>
-            <a href="#skills" data-i18n="nav-skills">Skills</a>
+            <a href="#services" data-i18n="nav-services">Services</a>
+            <a href="#templates" data-i18n="nav-projects">Projects</a>
+            <a href="#pricing" data-i18n="nav-pricing">Pricing</a>
+            <a href="#reviews" data-i18n="nav-reviews">Reviews</a>
             <a href="#contact" data-i18n="nav-contact">Contact</a>
           </nav>
         </div>
@@ -63,7 +65,7 @@
         <section class="hero">
           <div class="container hero-grid">
             <div class="hero-copy reveal">
-              <p class="eyebrow" data-i18n="hero-eyebrow">Frontend Developer • Designer</p>
+              <p class="eyebrow" data-i18n="hero-eyebrow">Web Developer • Bot Builder</p>
               <h1>
                 <span data-i18n="hero-title-line1">I build clean, modern websites</span>
                 <span data-i18n="hero-title-line2">that feel premium.</span>
@@ -75,14 +77,14 @@
               </p>
  
               <div class="cta-row">
-                <a class="btn btn-primary" href="#projects" data-i18n="btn-projects">View projects</a>
+                <a class="btn btn-primary" href="#templates" data-i18n="btn-projects">View projects</a>
                 <a class="btn btn-secondary" href="#contact" data-i18n="btn-contact">Contact me</a>
               </div>
  
               <ul class="hero-stats" aria-label="Quick profile stats">
                 <li><strong>3–4</strong><span data-i18n="stat-python">Years Python</span></li>
                 <li><strong>1</strong><span data-i18n="stat-frontend">Year frontend</span></li>
-                <li><strong>4</strong><span data-i18n="stat-projects">Projects</span></li>
+                <li><strong>8</strong><span data-i18n="stat-projects">Projects</span></li>
               </ul>
             </div>
  
@@ -275,6 +277,148 @@
             </div>
           </div>
         </section>
+
+        <section class="section service-section" id="services">
+          <div class="container">
+            <div class="section-heading reveal">
+              <p class="eyebrow" data-i18n="section-services">Services</p>
+              <h2 data-i18n="services-title">Useful digital work, built with care.</h2>
+              <p data-i18n="services-intro">Clear scope, responsive design and a direct line to the person building your project.</p>
+            </div>
+            <div class="service-grid">
+              <article class="service-card reveal"><span class="service-number">01</span><h3 data-i18n="service-web-title">Websites for small businesses</h3><p data-i18n="service-web-text">Landing pages and compact business sites designed to explain your offer and make it easy to contact you.</p><span class="service-stack">HTML · CSS · JavaScript</span></article>
+              <article class="service-card reveal"><span class="service-number">02</span><h3 data-i18n="service-bot-title">Telegram &amp; Discord bots</h3><p data-i18n="service-bot-text">Practical bots for FAQs, requests, review collection, notifications and simple admin workflows.</p><span class="service-stack">Python · Bot APIs</span></article>
+              <article class="service-card reveal"><span class="service-number">03</span><h3 data-i18n="service-review-title">Review workflows</h3><p data-i18n="service-review-text">Collect feedback privately, review it yourself and publish only the reviews you approve.</p><span class="service-stack">Moderation · Website updates</span></article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section template-section" id="templates">
+          <div class="container">
+            <div class="section-heading reveal">
+              <p class="eyebrow" data-i18n="section-templates">Website concepts</p>
+              <h2 data-i18n="templates-title">Four ideas, ready to explore.</h2>
+              <p data-i18n="templates-intro">These are original portfolio demos, not client endorsements. Open each complete responsive site.</p>
+            </div>
+            <div class="template-grid">
+              <article class="template-card reveal"><span class="template-kicker" data-i18n="template-apartments-type">Stays &amp; apartments</span><h3>Hearth &amp; Key</h3><p data-i18n="template-apartments-text">A warm, booking-focused concept for serviced apartments and short stays.</p><a class="template-link" href="projects/apartments/index.html" target="_blank" rel="noreferrer"><span data-i18n="template-open">Open demo</span><span aria-hidden="true">↗</span></a></article>
+              <article class="template-card reveal"><span class="template-kicker" data-i18n="template-cleaning-type">Local services</span><h3>Goodwell Cleaning</h3><p data-i18n="template-cleaning-text">A confident lead-generation website for a residential cleaning company.</p><a class="template-link" href="projects/cleaning/index.html" target="_blank" rel="noreferrer"><span data-i18n="template-open">Open demo</span><span aria-hidden="true">↗</span></a></article>
+              <article class="template-card reveal"><span class="template-kicker" data-i18n="template-venues-type">Events &amp; venues</span><h3>The Rowan House</h3><p data-i18n="template-venues-text">An editorial event-venue concept with enquiry-led customer journeys.</p><a class="template-link" href="projects/venues/index.html" target="_blank" rel="noreferrer"><span data-i18n="template-open">Open demo</span><span aria-hidden="true">↗</span></a></article>
+              <article class="template-card reveal"><span class="template-kicker" data-i18n="template-clinic-type">Healthcare</span><h3>Stillwell Dental</h3><p data-i18n="template-clinic-text">A calm, accessible website concept for an independent dental practice.</p><a class="template-link" href="projects/clinic/index.html" target="_blank" rel="noreferrer"><span data-i18n="template-open">Open demo</span><span aria-hidden="true">↗</span></a></article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section pricing-section" id="pricing">
+          <div class="container">
+            <div class="section-heading reveal">
+              <p class="eyebrow" data-i18n="section-pricing">Starting prices</p>
+              <h2 data-i18n="pricing-title">A clear place to start.</h2>
+              <p data-i18n="pricing-intro">Indicative starting prices in UAH. Final quote depends on scope, content and integrations.</p>
+            </div>
+            <div class="pricing-grid">
+              <article class="price-card reveal"><h3 data-i18n="price-landing-title">Landing page</h3><p data-i18n="price-landing-text">One responsive page with a strong visual presentation.</p><strong class="price-value" data-i18n="price-landing-value">from ₴3,500</strong><small class="price-time" data-i18n="time-landing">5–10 days</small><a href="#contact" class="price-link" data-i18n="price-ask">Discuss a project</a></article>
+              <article class="price-card reveal"><h3 data-i18n="price-business-title">Business website</h3><p data-i18n="price-business-text">A compact website with up to 5 pages.</p><strong class="price-value" data-i18n="price-business-value">from ₴5,500</strong><small class="price-time" data-i18n="time-business">7–14 days</small><a href="#contact" class="price-link" data-i18n="price-ask">Discuss a project</a></article>
+              <article class="price-card reveal"><h3 data-i18n="price-store-title">Online store</h3><p data-i18n="price-store-text">A store catalog with product and order flows.</p><strong class="price-value" data-i18n="price-store-value">from ₴12,000</strong><small class="price-time" data-i18n="time-store">from 3 weeks</small><a href="#contact" class="price-link" data-i18n="price-ask">Discuss a project</a></article>
+              <article class="price-card reveal"><h3 data-i18n="price-telegram-title">Telegram bot</h3><p data-i18n="price-telegram-text">Menu, requests and broadcasts.</p><strong class="price-value" data-i18n="price-telegram-value">from ₴2,000</strong><small class="price-time" data-i18n="time-telegram">2–5 days</small><a href="#contact" class="price-link" data-i18n="price-ask">Discuss a project</a></article>
+              <article class="price-card reveal"><h3 data-i18n="price-telegram-plus-title">Advanced Telegram bot</h3><p data-i18n="price-telegram-plus-text">Payments, booking and admin panel.</p><strong class="price-value" data-i18n="price-telegram-plus-value">from ₴5,000</strong><small class="price-time" data-i18n="time-telegram-plus">5–10 days</small><a href="#contact" class="price-link" data-i18n="price-ask">Discuss a project</a></article>
+              <article class="price-card reveal"><h3 data-i18n="price-discord-title">Discord bot</h3><p data-i18n="price-discord-text">Server commands and practical workflows.</p><strong class="price-value" data-i18n="price-discord-value">from ₴1,800</strong><small class="price-time" data-i18n="time-discord">2–5 days</small><a href="#contact" class="price-link" data-i18n="price-ask">Discuss a project</a></article>
+              <article class="price-card reveal"><h3 data-i18n="price-script-title">Program or script</h3><p data-i18n="price-script-text">Application, parser or automation script.</p><strong class="price-value" data-i18n="price-script-value">from ₴1,500</strong><small class="price-time" data-i18n="time-script">from 2 days</small><a href="#contact" class="price-link" data-i18n="price-ask">Discuss a project</a></article>
+              <article class="price-card reveal"><h3 data-i18n="price-figma-title">Landing design in Figma</h3><p data-i18n="price-figma-text">A polished desktop and mobile concept.</p><strong class="price-value" data-i18n="price-figma-value">from ₴3,000</strong><small class="price-time" data-i18n="time-figma">3–7 days</small><a href="#contact" class="price-link" data-i18n="price-ask">Discuss a project</a></article>
+              <article class="price-card reveal"><h3 data-i18n="price-animation-title">Website animations</h3><p data-i18n="price-animation-text">Motion and interaction for an existing site.</p><strong class="price-value" data-i18n="price-animation-value">from ₴1,000</strong><small class="price-time" data-i18n="time-animation">from 1 day</small><a href="#contact" class="price-link" data-i18n="price-ask">Discuss a project</a></article>
+            </div>
+            <p class="pricing-note" data-i18n="pricing-note">Draft starting prices — confirm or edit these before publishing. Hosting, paid services and major content entry are quoted separately.</p>
+          </div>
+        </section>
+
+        <section class="section order-section" id="order">
+          <div class="container">
+            <div class="order-layout reveal">
+              <div class="order-copy">
+                <p class="eyebrow" data-i18n="order-eyebrow">Project configurator</p>
+                <h2 data-i18n="order-title">Build the scope in 30 seconds.</h2>
+                <p data-i18n="order-intro">Choose what you need. I’ll prepare the exact scope and get back to you personally.</p>
+                <div class="order-trust">
+                  <span data-i18n="order-trust-1">Direct Telegram reply</span>
+                  <span data-i18n="order-trust-2">Clear starting quote</span>
+                  <span data-i18n="order-trust-3">No obligation</span>
+                </div>
+              </div>
+
+              <form class="order-form" id="project-order">
+                <fieldset>
+                  <legend data-i18n="order-project-type">What should we build?</legend>
+                  <label class="choice-card">
+                    <input type="radio" name="project" value="Landing page" checked />
+                    <span><strong data-i18n="order-choice-lp">Landing page</strong><small data-i18n="order-choice-lp-desc">One-page presentation</small></span>
+                    <b>₴3,500</b>
+                  </label>
+                  <label class="choice-card">
+                    <input type="radio" name="project" value="Business website" />
+                    <span><strong data-i18n="order-choice-business">Business website</strong><small data-i18n="order-choice-business-desc">Up to 4 pages</small></span>
+                    <b>₴5,500</b>
+                  </label>
+                </fieldset>
+
+                <fieldset>
+                  <legend data-i18n="order-addons">Useful add-ons</legend>
+                  <label class="addon-row">
+                    <input type="checkbox" name="addon" value="Telegram bot" data-price="2000" />
+                    <span><strong>Telegram bot</strong><small data-i18n="order-addon-tg">Requests, FAQ and notifications</small></span>
+                    <b>+₴2,000</b>
+                  </label>
+                  <label class="addon-row">
+                    <input type="checkbox" name="addon" value="Discord bot" data-price="1800" />
+                    <span><strong>Discord bot</strong><small data-i18n="order-addon-ds">Commands and server workflows</small></span>
+                    <b>+₴1,800</b>
+                  </label>
+                  <label class="addon-row">
+                    <input type="checkbox" name="addon" value="Customer accounts" data-price="6000" />
+                    <span><strong data-i18n="order-addon-accounts">Customer accounts</strong><small data-i18n="order-addon-accounts-desc">Login, profile and private area</small></span>
+                    <b>+₴6,000</b>
+                  </label>
+                  <label class="addon-row">
+                    <input type="checkbox" name="addon" value="English, Russian & Ukrainian" data-price="1500" />
+                    <span><strong data-i18n="order-addon-language">Full localization</strong><small data-i18n="order-addon-language-desc">EN · UK · RU</small></span>
+                    <b>+₴1,500</b>
+                  </label>
+                </fieldset>
+
+                <div class="order-fields">
+                  <label>
+                    <span data-i18n="order-name">Your name</span>
+                    <input name="name" autocomplete="name" required />
+                  </label>
+                  <label>
+                    <span data-i18n="order-contact">Telegram or email</span>
+                    <input name="contact" required />
+                  </label>
+                </div>
+
+                <div class="order-summary">
+                  <span data-i18n="order-estimate">Starting estimate</span>
+                  <strong id="order-total">₴3,500</strong>
+                </div>
+                <button class="btn btn-primary order-submit" type="submit" data-i18n="order-submit">Send project request</button>
+                <p class="order-disclaimer" data-i18n="order-disclaimer">The estimate is a starting scope, not a binding contract.</p>
+              </form>
+            </div>
+          </div>
+        </section>
+
+        <section class="section reviews-section" id="reviews">
+          <div class="container">
+            <div class="section-heading reveal">
+              <p class="eyebrow" data-i18n="section-reviews">Reviews</p>
+              <h2 data-i18n="reviews-title">Feedback, shared with permission.</h2>
+              <p data-i18n="reviews-intro">Reviews are checked by me before they appear here. No demo or unapproved testimonials.</p>
+            </div>
+            <div class="review-list" data-review-list aria-live="polite">
+              <p class="review-empty" data-i18n="reviews-empty">No approved reviews yet. Approved feedback will appear here.</p>
+            </div>
+            <a class="btn btn-secondary review-contact reveal" href="https://t.me/Surpr1seeeeee_bot" target="_blank" rel="noreferrer" data-i18n="reviews-contact">Message me on Telegram</a>
+          </div>
+        </section>
  
         <section class="section accent-panel" id="skills">
           <div class="container">
@@ -290,6 +434,8 @@
               <div class="skill-card reveal"><span data-i18n="skill-responsive">Responsive design</span></div>
               <div class="skill-card reveal"><span data-i18n="skill-ui">UI design</span></div>
               <div class="skill-card reveal"><span>React</span></div>
+              <div class="skill-card reveal"><span>Python</span></div>
+              <div class="skill-card reveal"><span data-i18n="skill-bots">Telegram / Discord bots</span></div>
             </div>
           </div>
         </section>
@@ -330,7 +476,7 @@
           </div>
  
           <div class="contact-list">
-            <a href="https://t.me/Surpr1se_n1" target="_blank" rel="noreferrer">Telegram</a>
+            <a href="https://t.me/Surpr1seeeeee_bot" target="_blank" rel="noreferrer">Telegram</a>
             <a href="https://discord.com/users/surpr1se_n1" target="_blank" rel="noreferrer">Discord</a>
             <a href="mailto:dimastanislavishin@gmail.com">dimastanislavishin@gmail.com</a>
           </div>

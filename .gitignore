@@ -147,3 +147,15 @@ vite.config.ts.timestamp-*
 
 # Turbo Repo
 .turbo
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Local bot settings and state
+bot/.env
+bot/data/
+.venv/
+
+# macOS
+.DS_Store

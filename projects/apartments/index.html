@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Thoughtful city apartments for weekends, work trips and longer stays. Find your place in the city with Hearth & Key.">
+  <meta name="theme-color" content="#f5f3ed">
+  <title>Hearth &amp; Key — City apartments, thoughtfully yours</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preconnect" href="https://images.unsplash.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"><script src="translations.js" defer></script><script src="language.js" defer></script><script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><div class="shell header-inner">
+    <a class="brand" href="index.html" aria-label="Hearth and Key home"><span class="brand-mark">H<span>&amp;</span>K</span><span class="brand-copy">HEARTH &amp; KEY<small>CITY RESIDENCES</small></span></a>
+    <nav id="site-nav" class="site-nav" aria-label="Main navigation"><a href="#stays">Our stays</a><a href="#experience">The experience</a><a href="#neighborhood">Neighborhood</a><a class="nav-cta" href="#enquire">Plan a stay <span>↗</span></a></nav>
+    <select class="language-toggle" data-language-toggle aria-label="Choose the site language"><option value="en">EN</option><option value="ru">RU</option><option value="uk">UA</option></select>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span>Menu</span><i></i><i></i></button>
+  </div></header>
+  <main id="main">
+    <section class="hero">
+      <img class="hero-image" src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&amp;fit=crop&amp;w=2200&amp;q=88" alt="A bright, carefully furnished city apartment living room">
+      <div class="hero-shade"></div>
+      <div class="shell hero-content"><p class="eyebrow eyebrow-light"><span></span> Independent city residences · London</p><h1>Come for the city.<br><em>Stay for the feeling.</em></h1><p>Considered apartments in the neighbourhoods you came to discover. The comforts of home, with a little more thought in every detail.</p><a class="button button-light" href="#stays">Find your place <span>↓</span></a></div>
+      <div class="hero-note">A BETTER KIND OF CITY STAY <span>01 — 04</span></div>
+    </section>
+    <section class="search-wrap"><div class="shell">
+      <form class="search-panel" data-stay-search>
+        <div class="field"><label for="search-arrival">Arrive</label><input id="search-arrival" name="arrival" type="date" required></div>
+        <div class="field"><label for="search-departure">Depart</label><input id="search-departure" name="departure" type="date" required></div>
+        <div class="field"><label for="search-guests">Guests</label><select id="search-guests" name="guests" required><option value="">Select</option><option value="1">1 guest</option><option value="2">2 guests</option><option value="3">3 guests</option><option value="4">4 guests</option><option value="5">5 guests</option><option value="6">6 guests</option></select></div>
+        <button class="button" type="submit">Ask about dates <span>↗</span></button>
+        <p class="search-hint">We’ll personally confirm availability. This isn’t a reservation.</p>
+      </form>
+    </div></section>
+    <section id="stays" class="section stays-section"><div class="shell">
+      <div class="section-heading"><div><p class="eyebrow"><span></span> Stay your way</p><h2>A little more room<br>to make it yours.</h2></div><p>Each residence has its own character. All have the thoughtful essentials for easy mornings, unhurried evenings and everything in between.</p></div>
+      <div class="stay-tools"><label for="stay-filter">Explore by</label><select id="stay-filter"><option value="all">All residences</option><option value="studio">Studios</option><option value="one-bedroom">One bedroom</option><option value="two-bedroom">Two bedrooms</option></select><span data-result-count>3 residences</span></div>
+      <div class="stay-grid">
+        <article class="stay-card" data-type="one-bedroom" data-guests="2" id="garden-flat">
+          <a class="stay-image" href="#enquire"><img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&amp;fit=crop&amp;w=950&amp;q=84" alt="Garden Flat, a light one-bedroom city apartment"><span class="image-label">Quiet favourite</span><span class="image-index">01 / 03</span></a>
+          <div class="stay-card-copy"><div class="stay-title"><div><p class="stay-kind">ONE BEDROOM · BLOOMSBURY</p><h3>Garden Flat</h3></div><p class="night-price">From <strong>£168</strong><small>per night</small></p></div><p>Green views, soft morning light and a generous table for coffee or getting a little work done.</p><div class="stay-specs"><span>2 guests</span><span>56 m²</span><span>Garden outlook</span></div><a class="inline-link" data-select-stay="Garden Flat" href="#enquire">Ask about this apartment <span>↗</span></a></div>
+        </article>
+        <article class="stay-card" data-type="two-bedroom" data-guests="4" id="the-courtyard">
+          <a class="stay-image" href="#enquire"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&amp;fit=crop&amp;w=950&amp;q=84" alt="The Courtyard, a spacious two-bedroom residence"><span class="image-label">Made for longer stays</span><span class="image-index">02 / 03</span></a>
+          <div class="stay-card-copy"><div class="stay-title"><div><p class="stay-kind">TWO BEDROOMS · CLERKENWELL</p><h3>The Courtyard</h3></div><p class="night-price">From <strong>£246</strong><small>per night</small></p></div><p>A proper home base with a full kitchen, space to gather and a tucked-away courtyard.</p><div class="stay-specs"><span>4 guests</span><span>82 m²</span><span>Private courtyard</span></div><a class="inline-link" data-select-stay="The Courtyard" href="#enquire">Ask about this apartment <span>↗</span></a></div>
+        </article>
+        <article class="stay-card" data-type="studio" data-guests="2" id="the-atelier">
+          <a class="stay-image" href="#enquire"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&amp;fit=crop&amp;w=950&amp;q=84" alt="The Atelier, a considered studio apartment"><span class="image-label">A clever little space</span><span class="image-index">03 / 03</span></a>
+          <div class="stay-card-copy"><div class="stay-title"><div><p class="stay-kind">STUDIO · FITZROVIA</p><h3>The Atelier</h3></div><p class="night-price">From <strong>£132</strong><small>per night</small></p></div><p>Everything in its right place: a calm, clever studio a short stroll from the West End.</p><div class="stay-specs"><span>2 guests</span><span>38 m²</span><span>Central location</span></div><a class="inline-link" data-select-stay="The Atelier" href="#enquire">Ask about this apartment <span>↗</span></a></div>
+        </article>
+      </div>
+      <p class="fine-print">Example residences and rates for demonstration. Final availability, fees and house rules should be confirmed directly before booking.</p>
+    </div></section>
+    <section id="experience" class="section experience-section"><div class="shell split">
+      <div class="split-photo"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&amp;fit=crop&amp;w=1300&amp;q=86" alt="Inviting lounge space in a thoughtfully furnished apartment"><span class="photo-caption">A PLACE TO LAND, NOT JUST SLEEP</span></div>
+      <div class="split-copy"><p class="eyebrow"><span></span> Hospitality, with room to breathe</p><h2>The comforts you expect.<br>The details you remember.</h2><p>Fresh linen, a real coffee setup and room to unpack. Our small local team is close by when you need us, and happy to let you settle in when you don’t.</p><div class="benefit-list"><div><span>01</span><p><strong>Arrive without the fuss</strong><small>Clear check-in, helpful local support and no awkward handover.</small></p></div><div><span>02</span><p><strong>Stay like you belong</strong><small>Proper kitchens, thoughtful storage and neighbourhood notes from our team.</small></p></div><div><span>03</span><p><strong>Make the city yours</strong><small>Walkable addresses chosen for the life around them, not just the postcode.</small></p></div></div></div>
+    </div></section>
+    <section id="neighborhood" class="section neighborhood-section"><div class="shell neighborhood-grid"><div><p class="eyebrow eyebrow-light"><span></span> Outside your front door</p><h2>The best bit is<br>just around the corner.</h2><p>Each stay comes with a short, personal guide to the independent places that make its neighbourhood feel like home.</p><a class="text-link-light" href="#enquire">Tell us what you love to do <span>↗</span></a></div><div class="neighborhood-tiles"><figure><img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&amp;fit=crop&amp;w=700&amp;q=82" alt="Neighbourhood cafe, one of our local recommendations"><figcaption>THE FIRST COFFEE</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&amp;fit=crop&amp;w=700&amp;q=82" alt="Independent restaurant a short walk from the apartment"><figcaption>THE LONG LUNCH</figcaption></figure></div></div></section>
+    <section class="section quote-section"><div class="shell quote"><p class="eyebrow"><span></span> Notes from guests</p><blockquote>“The apartment made the city feel like ours. Thoughtfully put together, brilliantly located — and the kind of place you want to come back to.”</blockquote><p class="quote-byline">JAMIE &amp; ALEX · FOUR-NIGHT STAY</p><span class="quote-score">★★★★★ &nbsp; GUEST EXPERIENCE</span></div></section>
+    <section id="enquire" class="section enquiry-section"><div class="shell enquiry-panel">
+      <div class="enquiry-intro"><p class="eyebrow"><span></span> Your dates, your way</p><h2>Tell us what you’re looking for.</h2><p>Send a quick enquiry and our local team will come back with availability and the details. Nothing is confirmed until we reply.</p><div class="direct-contact"><span>Prefer a conversation?</span><a href="mailto:stays@hearthandkey.example">stays@hearthandkey.example</a></div></div>
+      <form class="enquiry-form" data-email-form data-recipient="stays@hearthandkey.example">
+        <div class="field"><label for="guest-name">Your name</label><input id="guest-name" name="name" autocomplete="name" required maxlength="100"></div>
+        <div class="field"><label for="guest-email">Email address</label><input id="guest-email" name="email" type="email" autocomplete="email" required maxlength="254"></div>
+        <div class="field"><label for="guest-arrival">Arrive</label><input id="guest-arrival" name="arrival" type="date" required></div>
+        <div class="field"><label for="guest-departure">Depart</label><input id="guest-departure" name="departure" type="date" required></div>
+        <div class="field"><label for="guest-count">Guests</label><select id="guest-count" name="guests" required><option value="">Select</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></div>
+        <div class="field"><label for="guest-stay">Apartment</label><select id="guest-stay" name="stay"><option value="">No preference yet</option><option>Garden Flat</option><option>The Courtyard</option><option>The Atelier</option></select></div>
+        <div class="field field-wide"><label for="guest-note">Anything else we should know?</label><textarea id="guest-note" name="message" rows="3" maxlength="1500" placeholder="A little about your trip, if you like"></textarea></div>
+        <p class="form-note field-wide">Demo enquiry only. Your email app will open with a draft; no booking is made.</p>
+        <button class="button field-wide" type="submit">Prepare my enquiry <span>↗</span></button>
+        <p class="form-status field-wide" data-form-status role="status" aria-live="polite"></p>
+      </form>
+    </div></section>
+  </main>
+  <footer class="site-footer"><div class="shell footer-top"><a class="brand brand-footer" href="index.html"><span class="brand-mark">H<span>&amp;</span>K</span><span class="brand-copy">HEARTH &amp; KEY<small>CITY RESIDENCES</small></span></a><p>Considered city apartments, with a little more room to feel at home.</p><nav aria-label="Footer"><a href="#stays">Residences</a><a href="#experience">Our approach</a><a href="#enquire">Enquire</a></nav><a href="README.md">About this template ↗</a></div><div class="shell footer-bottom"><span>© <span data-year>2026</span> Hearth &amp; Key · Fictional concept</span><span>Example content — replace before publishing.</span></div></footer>
+</body>
+</html>
