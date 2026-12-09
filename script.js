@@ -17,7 +17,7 @@ const translations = {
     'hero-eyebrow': 'Web Developer • Bot Builder',
     'hero-title-line1': 'I build clean, modern websites',
     'hero-title-line2': 'that feel premium.',
-    'hero-lead': 'I’m Dmitry, a web developer from Kyiv, Ukraine. I create stylish landing pages, interactive websites and practical Telegram and Discord bots for small businesses.',
+    'hero-lead': 'I’m Surpr1se, a web developer from Kyiv, Ukraine. I create modern websites and practical Telegram and Discord bots for small businesses.',
     'btn-projects': 'View projects',
     'btn-contact': 'Contact me',
     'stat-python': 'Years Python',
@@ -191,7 +191,7 @@ const translations = {
     'hero-eyebrow': 'Веброзробник • Створюю ботів',
     'hero-title-line1': 'Створюю сучасні сайти',
     'hero-title-line2': 'які виглядають преміально.',
-    'hero-lead': 'Я Дмитро, веброзробник із Києва. Створюю стильні лендинги, інтерактивні сайти та практичні Telegram і Discord боти для малого бізнесу.',
+    'hero-lead': 'Я Surpr1se, веброзробник із Києва. Створюю сучасні сайти та практичні Telegram і Discord боти для малого бізнесу.',
     'btn-projects': 'Подивитися проєкти',
     'btn-contact': 'Зв’язатися',
     'stat-python': 'Роки Python',
@@ -365,7 +365,7 @@ const translations = {
     'hero-eyebrow': 'Веб-разработчик • Создатель ботов',
     'hero-title-line1': 'Создаю современные сайты',
     'hero-title-line2': 'которые выглядят премиально.',
-    'hero-lead': 'Я Дмитрий, веб-разработчик из Киева. Создаю стильные лендинги, интерактивные сайты и практичных Telegram- и Discord-ботов для малого бизнеса.',
+    'hero-lead': 'Я Surpr1se, веб-разработчик из Киева. Создаю современные сайты и практичные Telegram- и Discord-боты для малого бизнеса.',
     'btn-projects': 'Посмотреть проекты',
     'btn-contact': 'Связаться со мной',
     'stat-python': 'Лет Python',
@@ -723,5 +723,5 @@ revealItems.forEach((item) => observer.observe(item));
 window.addEventListener('load', () => {
   setTimeout(() => {
     document.body.classList.add('page-ready');
-  }, 900);
+  }, 1800);
 });

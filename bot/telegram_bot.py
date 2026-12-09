@@ -67,7 +67,7 @@ def menu_keyboard():
             [{"text": "💰 Цены", "callback_data": "menu:prices"}],
             [{"text": "✍️ Оставить отзыв", "callback_data": "menu:review"}],
             [{"text": "📝 Обсудить проект", "callback_data": "menu:quote"}],
-            [{"text": "📬 Написать Дмитрию", "url": TELEGRAM_CONTACT_URL}],
+            [{"text": "📬 Написать Surpr1se", "url": TELEGRAM_CONTACT_URL}],
         ]
         + (
             [[{"text": "Discord server", "url": DISCORD_INVITE_URL}]]
@@ -183,7 +183,7 @@ def process_project_order(sender, start_payload):
     )
     send_message(
         user_id,
-        "Спасибо! Ваш проектный запрос принят. Дмитрий получит детали и свяжется с вами в Telegram.",
+        "Спасибо! Ваш проектный запрос принят. Surpr1se получит детали и свяжется с вами в Telegram.",
         menu_keyboard(),
     )
     return True
@@ -388,7 +388,7 @@ def handle_message(message):
             try:
                 send_message(
                     target_chat,
-                    "💬 Ответ Дмитрия по вашему проекту:\n\n" + text,
+                    "💬 Ответ Surpr1se по вашему проекту:\n\n" + text,
                     menu_keyboard(),
                 )
                 clear_flow(chat_id)
@@ -496,7 +496,7 @@ def handle_message(message):
             text,
         )
         clear_flow(chat_id)
-        send_message(chat_id, "Заявка отправлена. Дмитрий свяжется с вами в этом чате.", menu_keyboard())
+        send_message(chat_id, "Заявка отправлена. Surpr1se свяжется с вами в этом чате.", menu_keyboard())
         notify_admin(
             f"Новая заявка из Telegram\n"
             f"От: {author_name} ({username}, ID {user_id})\n"

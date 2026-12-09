@@ -205,7 +205,7 @@ async def portfolio(interaction: discord.Interaction):
     await interaction.response.send_message(PORTFOLIO_URL, ephemeral=True)
 
 
-@bot.tree.command(name="contact", description="Связаться с Дмитрием")
+@bot.tree.command(name="contact", description="Связаться с Surpr1se")
 async def contact(interaction: discord.Interaction):
     await interaction.response.send_message(
         f"Telegram: {TELEGRAM_CONTACT_URL}", ephemeral=True
