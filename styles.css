@@ -20,27 +20,29 @@
 }
 
 body.theme-light {
-  --bg: #f4f1f8;
-  --panel: rgba(255, 255, 255, 0.94);
-  --panel-soft: #ebe6f3;
-  --text: #17111f;
-  --muted: #675c77;
-  --line: rgba(82, 52, 118, 0.12);
-  --shadow: 0 24px 70px rgba(82, 52, 118, 0.12);
-  --accent: #17111f;
-  --accent-soft: #ede7f5;
-  --accent-strong: #7550bd;
-  --hero-highlight: rgba(117, 80, 189, 0.16);
-  --header-bg: rgba(244, 241, 248, 0.78);
-  --toggle-bg: #ded5ed;
-  --toggle-knob: #7550bd;
-  --toggle-label: #241a31;
-  --lang-bg: rgba(255, 255, 255, 0.72);
-  --lang-active: #251637;
+  background-color: #f7f5fb !important;
+  --bg: #f7f5fb;
+  --panel: #ffffff;
+  --panel-soft: #f0ecf7;
+  --text: #181223;
+  --muted: #625770;
+  --line: rgba(89, 60, 125, 0.16);
+  --shadow: 0 22px 58px rgba(78, 48, 112, 0.12);
+  --accent: #181223;
+  --accent-soft: #eee8f6;
+  --accent-strong: #7651bb;
+  --hero-highlight: rgba(118, 81, 187, 0.18);
+  --header-bg: rgba(247, 245, 251, 0.88);
+  --toggle-bg: #e6def1;
+  --toggle-knob: #7651bb;
+  --toggle-label: #251c32;
+  --lang-bg: rgba(255, 255, 255, 0.92);
+  --lang-active: #7651bb;
   --lang-active-text: #ffffff;
 }
 
 body.theme-dark {
+  background: #09070f !important;
   --bg: #09070f;
   --panel: rgba(20, 15, 31, 0.92);
   --panel-soft: #100c19;
@@ -73,15 +75,26 @@ html {
 }
 
 body {
-  font-family: "Inter", sans-serif;
+  font-family: "Manrope", sans-serif;
   background:
     radial-gradient(circle at 82% 8%, rgba(139, 92, 246, 0.15), transparent 22rem),
     radial-gradient(circle at 12% 36%, rgba(76, 29, 149, 0.12), transparent 28rem),
     var(--bg);
+  background-color: var(--bg);
   color: var(--text);
   line-height: 1.6;
   transition: background 0.35s ease, color 0.35s ease;
   overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+.brand,
+.eyebrow,
+.btn,
+.nav-wrap {
+  font-family: "Space Grotesk", "Manrope", sans-serif;
 }
 
 body::before {
@@ -360,7 +373,22 @@ body.theme-dark .toggle-knob {
 }
 
 .hero {
+  position: relative;
   padding: 72px 0 48px;
+  isolation: isolate;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    linear-gradient(rgba(167, 139, 250, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(167, 139, 250, 0.045) 1px, transparent 1px);
+  background-size: 42px 42px;
+  mask-image: radial-gradient(circle at 68% 45%, black 0, transparent 65%);
 }
 
 .hero-grid {
@@ -443,10 +471,13 @@ body.theme-dark .toggle-knob {
   position: relative;
   width: min(420px, 100%);
   padding: 30px 28px 18px;
-  border: 1px solid var(--line);
+  border: 1px solid rgba(196, 181, 253, 0.18);
   border-radius: 34px;
-  background: rgba(255, 255, 255, 0.78);
-  box-shadow: var(--shadow);
+  background:
+    linear-gradient(145deg, rgba(196, 181, 253, 0.08), transparent 38%),
+    var(--panel);
+  box-shadow: var(--shadow), inset 0 1px 0 rgba(255,255,255,.08);
+  backdrop-filter: blur(18px);
 }
 
 body.theme-dark .profile-card,
@@ -758,6 +789,16 @@ body.theme-dark .accent-card {
   border-radius: 22px;
   background: var(--panel);
   box-shadow: var(--shadow);
+  transition: transform 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease;
+}
+
+.service-card:hover,
+.template-card:hover,
+.price-card:hover,
+.review-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(167, 139, 250, 0.38);
+  box-shadow: 0 28px 76px rgba(91, 52, 148, 0.24);
 }
 
 .service-number,
